@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MonasteryConnect Design System
+All colors, gradients, fonts, and animations for Sikkim's spiritual heritage platform.
+Inspired by Buddhist monasteries, Himalayan landscapes, and prayer flags.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Core Colors - MonasteryConnect Palette */
+    --background: 45 15% 97%;  /* Off-White #F8F8F8 */
+    --foreground: 210 15% 20%; /* Dark Slate #2F4F4F */
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 20%;
+
+    /* Primary: Monastery Gold */
+    --primary: 45 70% 52%; /* #D4AF37 */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 45 80% 65%;
+
+    /* Secondary: Himalayan Blue */
+    --secondary: 207 43% 49%; /* #4682B4 */
+    --secondary-foreground: 0 0% 100%;
+
+    /* Accent Colors */
+    --accent: 142 52% 49%; /* Forest Green #3CB371 */
+    --accent-foreground: 0 0% 100%;
+    
+    --prayer-red: 348 83% 47%; /* Prayer Flag Red #DC143C */
+    --prayer-red-foreground: 0 0% 100%;
+
+    /* Neutral Tones */
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 41%; /* Stone Grey #696969 */
+
+    --stone: 0 0% 41%; /* Stone Grey */
+    --stone-light: 0 0% 85%;
+
+    --destructive: 348 83% 47%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 95%;
+    --ring: 45 70% 52%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-monastery: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+    --gradient-himalayan: linear-gradient(180deg, hsl(var(--secondary)) 0%, hsl(var(--accent)) 100%);
+    --gradient-prayer: linear-gradient(90deg, hsl(var(--prayer-red)) 0%, hsl(var(--primary)) 50%, hsl(var(--accent)) 100%);
+    --gradient-serene: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+
+    /* Shadows */
+    --shadow-monastery: 0 10px 30px -5px hsl(var(--primary) / 0.3);
+    --shadow-himalayan: 0 20px 40px -10px hsl(var(--secondary) / 0.25);
+    --shadow-card: 0 4px 20px -2px hsl(0 0% 0% / 0.1);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.4);
+
+    /* Typography Scale */
+    --font-heading: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    --font-body: 'Open Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* Animation Durations */
+    --transition-fast: 200ms;
+    --transition-normal: 300ms;
+    --transition-slow: 500ms;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode for evening monastery visits */
+    --background: 210 15% 8%; /* Darker slate */
+    --foreground: 45 15% 95%;
+
+    --card: 210 15% 12%;
+    --card-foreground: 45 15% 95%;
+
+    --popover: 210 15% 12%;
+    --popover-foreground: 45 15% 95%;
+
+    --primary: 45 70% 60%; /* Brighter gold in dark */
+    --primary-foreground: 210 15% 8%;
+    --primary-glow: 45 80% 70%;
+
+    --secondary: 207 50% 60%; /* Brighter blue in dark */
+    --secondary-foreground: 210 15% 8%;
+
+    --accent: 142 60% 55%; /* Brighter green in dark */
+    --accent-foreground: 210 15% 8%;
+
+    --prayer-red: 348 85% 55%; /* Brighter red in dark */
+    --prayer-red-foreground: 210 15% 8%;
+
+    --muted: 210 15% 15%;
+    --muted-foreground: 45 10% 70%;
+
+    --stone: 45 10% 70%;
+    --stone-light: 210 10% 25%;
+
+    --destructive: 348 85% 55%;
+    --destructive-foreground: 210 15% 8%;
+
+    --border: 210 15% 20%;
+    --input: 210 15% 15%;
+    --ring: 45 70% 60%;
+
+    /* Dark mode gradients */
+    --gradient-monastery: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+    --gradient-himalayan: linear-gradient(180deg, hsl(var(--secondary)) 0%, hsl(var(--accent)) 100%);
+    --gradient-prayer: linear-gradient(90deg, hsl(var(--prayer-red)) 0%, hsl(var(--primary)) 50%, hsl(var(--accent)) 100%);
+    --gradient-serene: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+
+    /* Dark mode shadows */
+    --shadow-monastery: 0 10px 30px -5px hsl(var(--primary) / 0.4);
+    --shadow-himalayan: 0 20px 40px -10px hsl(var(--secondary) / 0.35);
+    --shadow-card: 0 4px 20px -2px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.5);
+
+    /* Sidebar for future use */
+    --sidebar-background: 210 15% 10%;
+    --sidebar-foreground: 45 15% 90%;
+    --sidebar-primary: 45 70% 55%;
+    --sidebar-primary-foreground: 210 15% 8%;
+    --sidebar-accent: 210 15% 15%;
+    --sidebar-accent-foreground: 45 15% 90%;
+    --sidebar-border: 210 15% 20%;
+    --sidebar-ring: 45 70% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-body);
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+
+  .monastery-gradient {
+    background: var(--gradient-monastery);
+  }
+
+  .himalayan-gradient {
+    background: var(--gradient-himalayan);
+  }
+
+  .prayer-gradient {
+    background: var(--gradient-prayer);
+  }
+
+  .serene-gradient {
+    background: var(--gradient-serene);
+  }
+}
+
+@layer components {
+  /* Smooth animations and micro-interactions */
+  .smooth-transition {
+    transition: all var(--transition-normal) cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .hover-lift {
+    @apply smooth-transition hover:-translate-y-1;
+  }
+
+  .hover-glow {
+    @apply smooth-transition hover:shadow-[var(--shadow-glow)];
+  }
+
+  .monastery-shadow {
+    box-shadow: var(--shadow-monastery);
+  }
+
+  .himalayan-shadow {
+    box-shadow: var(--shadow-himalayan);
+  }
+
+  .card-shadow {
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Parallax and scroll effects */
+  .parallax-slow {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+
+  /* Glass morphism effects */
+  .glass-monastery {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+
+  .glass-dark {
+    @apply bg-black/10 backdrop-blur-md border border-black/20;
+  }
+}
